@@ -1,6 +1,6 @@
 # SPA-Resistant Differential Jacobi Quartic Ladders for Even-Cofactor BLS12 Curves
 
-[![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.%3CDOI%3E-blue)](https://doi.org/10.5281/zenodo.<DOI>)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25388673.svg)](https://doi.org/10.5281/zenodo.25388673)
 
 [![Magma](https://img.shields.io/badge/Magma-V2.29--6%20%2F%20V2.30--1-informational)](http://magma.maths.usyd.edu.au/magma/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
