@@ -93,7 +93,7 @@ The web-based Magma Calculator enforces a 60-second execution limit (5 min. for 
 
 ### 📚 Academic Citation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23536593.svg)](https://doi.org/10.5281/zenodo.23536593)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25387624.svg)](https://doi.org/10.5281/zenodo.25387624)
 
 If you utilize these scripts or the BLS12-479+ / BLS12-539+ curve parameters in your research, please cite the associated paper:
 
@@ -104,7 +104,7 @@ If you utilize these scripts or the BLS12-479+ / BLS12-539+ curve parameters in 
   year         = {2026},
   publisher    = {Zenodo},
   version      = {v1.0.0},
-  doi          = {10.5281/zenodo.<DOI>},
-  url          = {https://doi.org/10.5281/zenodo}
+  doi          = {10.5281/zenodo.25387624},
+  url          = {https://doi.org/10.5281/zenodo.25387624}
 }
 ```
