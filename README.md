@@ -1,6 +1,7 @@
 # SPA-Resistant Differential Jacobi Quartic Ladders for Even-Cofactor BLS12 Curves
 
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.%3CDOI%3E-blue)](https://doi.org/10.5281/zenodo.<DOI>)
+
 [![Magma](https://img.shields.io/badge/Magma-V2.29--6%20%2F%20V2.30--1-informational)](http://magma.maths.usyd.edu.au/magma/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
@@ -86,3 +87,24 @@ Executed locally on a MacBook Pro (`MacBookPro13,3`, 2.7 GHz Quad-Core Intel Cor
 
 ```bash
 magma dual-curve-SPA-resistant-benchmark.m
+```
+> **Quick Verification (Magma Online Calculator).**
+The web-based Magma Calculator enforces a 60-second execution limit (5 min. for V2.30-1). For fast assertion verification and quick timing checks, set `ITERATIONS := 50;` at the bottom of `dual-curve-SPA-resistant-benchmark.m` (runs in ~6 seconds across both curves). For publication-grade averaging matching the manuscript tables, keep `ITERATIONS := 100000;` on a local Magma installation.
+
+### 📚 Academic Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23536593.svg)](https://doi.org/10.5281/zenodo.23536593)
+
+If you utilize these scripts or the BLS12-479+ / BLS12-539+ curve parameters in your research, please cite the associated paper:
+
+```bibtex
+@misc{Chmora2026SPALaddersCode,
+  author       = {Chmora, Andrey L.},
+  title        = {{SPA-Resistant Constant-Time G1 Arithmetic on Even-Cofactor BLS12 Curves: Magma Verification and Benchmark Suite}},
+  year         = {2026},
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.<DOI>},
+  url          = {https://doi.org/10.5281/zenodo}
+}
+```
