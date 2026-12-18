@@ -54,8 +54,8 @@ Small-constant multiplications by &plusmn;3 are counted as additions; speedup vs
 | <b>Jacobi <i>w</i> = <i>x</i><sup>2</sup> diff.</b> | <b>2</b> | <b>6M + 6S</b> | <b>12.00M</b> | <b>10.80M</b> | <b>10.50M</b> | <b>1.86&times; (&minus;46.2%)</b> |
 | <b>Jacobi <i>w'</i> = &radic;3&middot;<i>x</i><sup>2</sup> diff.</b> | <b>2</b> | <b>5M + 6S</b> | <b>11.00M</b> | <b>9.80M</b> | <b>9.50M</b> | <b>2.05&times; (&minus;51.3%)</b> |
 
-## Empirical Benchmarks (Magma V2.29-6, 100,000 Iterations)
-
+## Empirical Benchmarks 
+>**Magma V2.29-6, 100,000 Iterations reported in M cyc = 10<sup>6</sup> CPU clock cycles.**
 Executed locally on a MacBook Pro (`MacBookPro13,3`, 2.7 GHz Quad-Core Intel Core i7, 16 GB RAM) with `SetSeed(20261129)` and `ClockCycles()` averaged over 100,000 iterations per kernel. Every implementation passes exact live-point assertions against Magma's native `k*P` on both full-subgroup <b>G</b><sub>1</sub> scalars and full-cofactor Fast Cofactor Clearing (FCC) + 2-isogeny projection onto <i>E</i>.
 
 ### BLS12-479+ (321-bit <b>G</b><sub>1</sub> Scalar / 81-bit FCC)
