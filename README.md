@@ -44,9 +44,9 @@ This repository verifies and benchmarks:
 
 ## Per-Bit Algebraic Complexity (Compiled C/Rust Projections)
 
-Small-constant multiplications by &plusmn;3 are counted as additions; speedup vs. complete RCB (<i>a</i> = 0) is evaluated at <i>S</i> = 0.75<b>M</b>.
+Small-constant multiplications by &plusmn;3 are counted as additions; speedup vs. complete RCB (<i>a</i> = 0) is evaluated at <b>S</b> = 0.75<b>M</b>.
 
-| SPA-Resistant Ladder | Coords | Formula / bit | <i>S</i> = 1.0<b>M</b> | <i>S</i> = 0.8<b>M</b> | <i>S</i> = 0.75<b>M</b> | vs. RCB (0.75<b>M</b>) |
+| SPA-Resistant Ladder | Coords | Formula / bit | <b>S</b> = 1.0<b>M</b> | <b>S</b> = 0.8<b>M</b> | <b>S</b> = 0.75<b>M</b> | vs. RCB (0.75<b>M</b>) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | Jacobi <b>P</b><sup>2</sup> | 3 | 12<b>M</b> + 11<b>S</b> | 23.00<b>M</b> | 20.80<b>M</b> | 20.25<b>M</b> | 0.96&times; (+3.8%) |
 | RCB (<i>a</i> = 0) | 3 | 18<b>M</b> + 2<b>S</b> | 20.00<b>M</b> | 19.60<b>M</b> | 19.50<b>M</b> | 1.00&times; (baseline) |
